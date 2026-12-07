@@ -1,0 +1,4 @@
+interface:
+  display_name: "Exam Sheet"
+  short_description: "Build a printable exam sheet from your course materials"
+  default_prompt: "Use $exam-sheet to prepare an exam sheet for my course. Start with step 1."
